@@ -35,7 +35,7 @@ h1, h2, h3 {
 -------------------- */
 
 a {
-  color: var(--theme-color);
+  color: #00bfff;
   text-decoration: none;
 }
 
@@ -72,6 +72,6 @@ th {
   color: #fff;
 }
 th, td {
-  border: solid 1px #f9f9f9;
+  border: solid 1px #f0f0f0;
   padding: 0.5rem;
 }
